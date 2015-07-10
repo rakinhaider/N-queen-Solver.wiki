@@ -6,6 +6,7 @@ Welcome to the N-queen-Solver wiki!
 constraint satisfaction problem (CSP). You will then write a backtrack algorithm that will solve the CSP. In addition, you
 will also use minimum remaining (MRV) value heuristic for variable ordering and forward checking. You will need to
 print a valid solution first followed by all valid solutions of the problem.
+
 **Problem definition**. An  queens problem asks you to place  queens in an  ×  chessboard so that no two queens
 attack each other. The following figure shows a valid solution of -Queens problem for  = 8 where Q indicates a
 placement of a queen.
