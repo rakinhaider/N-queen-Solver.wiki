@@ -13,8 +13,11 @@ placement of a queen.
 **N-Queens as a CSP**. First, we will model the problem as a CSP.
 We will assume  variables 
 X1,X2,X2 , … Xn,  where
+
 1. Each variable  represents the column # of the queen in the  i−th row.
+
 2. Each variable  can have one of the eight values: 1, 2, … ,8.
+
 3. A variable Xi = j  implies that in the i-th row a queen is placed in  j− tℎ column
 
 The complete assignment description can be found [here](https://github.com/rakinhaider/N-queen-Solver/blob/master/N-Queens-CSP-Assignment.pdf).
